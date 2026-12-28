@@ -24,16 +24,6 @@ Questions, accepted spellings, hints, replies, the final note and the credits ar
     npm test        # also checks that the hidden letters still fit the banner
     npm run build   # rewrites index.html
 
-## Put it online for free
+## Online hosting
 
-Upload the `site` folder, which holds only the game.
-
-1. Go to https://www.cloudflare.com/drop/ and drag the `site` folder in.
-2. Open the link it gives you and try the game.
-3. Press Claim within the hour and sign in (a free account is enough). Unclaimed sites are deleted.
-
-https://app.netlify.com/drop works the same way.
-
-Anyone with the link can open the game, and it has family names and Masi's workplace in it. The page asks search engines not to list it.
-
-The microphone needs an `https://` address, which both hosts give you. Where it isn't allowed, press and hold blows the candles out instead.
+Hosted online at https://merry-masi-bday.krishivt.workers.dev/
